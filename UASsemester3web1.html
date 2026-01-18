@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Company Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        /* HEADER */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            padding: 15px;
+            background: #f4f4f4;
+            border-bottom: 1px solid #ccc;
+        }
+
+        .header-left {
+            display: flex;
+            gap: 15px;
+        }
+
+        .logo {
+            width: 60px;
+            height: 60px;
+            background: #ccc;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+
+        .tagline {
+            font-size: 14px;
+            color: #555;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px;
+            background: #e0e0e0;
+        }
+
+        .navbar ul {
+            list-style: none;
+            display: flex;
+            gap: 15px;
+        }
+
+        .navbar input {
+            padding: 5px;
+        }
+
+        /* HERO */
+        .hero {
+            height: 250px;
+            background: #ccc;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+        }
+
+        /* CONTENT */
+        .content {
+            display: flex;
+            padding: 20px;
+            gap: 20px;
+        }
+
+        .main-content {
+            flex: 3;
+        }
+
+        .story {
+            display: flex;
+            gap: 15px;
+            margin: 15px 0;
+        }
+
+        .story-image {
+            width: 150px;
+            height: 150px;
+            background: #ddd;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .story-text button {
+            margin-top: 10px;
+            padding: 5px 10px;
+        }
+
+        /* NEWSLETTER */
+        .newsletter {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        .news-item {
+            height: 100px;
+            background: #ddd;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* SIDEBAR */
+        .sidebar {
+            flex: 1;
+            background: #f9f9f9;
+            padding: 10px;
+        }
+
+        .video {
+            height: 150px;
+            background: #ccc;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 10px;
+            font-size: 30px;
+        }
+
+        /* FOOTER */
+        .footer {
+            text-align: center;
+            padding: 15px;
+            background: #e0e0e0;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header-left">
+            <div class="logo">SORA</div>
+            <div>
+                <h1>SORA COMPANY</h1>
+                <p class="tagline">SORA GAME AND PLAY</p>
+            </div>
+        </div>
+
+        <select>
+            <option>EN</option>
+            <option>ID</option>
+            <option>FR</option>
+            <option>DE</option>
+        </select>
+    </header>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <ul>
+            <li>Home</li>
+            <li>Game</li>
+            <li>Download</li>
+            <li>Buy Now</li>
+            <li>Support</li>
+            <li>About Us</li>
+        </ul>
+        <input type="text" placeholder="Search...">
+    </nav>
+
+    <!-- HERO IMAGE -->
+    <section class="hero">
+        Hero Image
+    </section>
+
+    <!-- CONTENT -->
+    <main class="content">
+
+        <!-- LEFT -->
+        <section class="main-content">
+            <h3>Top Story Headline</h3>
+
+            <div class="story">
+                <div class="story-image">Image</div>
+                <div class="story-text">
+                    <p>
+                        Mainkan game terbaru dari kami
+                    </p>
+                    <button>Download</button>
+                    <button>Purchase</button>
+                </div>
+            </div>
+
+            <h4>Monthly Newsletter</h4>
+            <div class="newsletter">
+                <div class="news-item">Image</div>
+                <div class="news-item">Image</div>
+                <div class="news-item">Image</div>
+                <div class="news-item">Image</div>
+            </div>
+        </section>
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <h4>Company Video</h4>
+            <div class="video">▶</div>
+
+            <h4>Navigate</h4>
+            <ul>
+                <li>Item Name</li>
+                <li>Item Name</li>
+                <li>Item Name</li>
+                <li>Item Name</li>
+            </ul>
+        </aside>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>Home | Products | Privacy | Terms | Site Maps | Links</p>
+        <p>© 2026 SORA COMPANY</p>
+    </footer>
+
+</body>
+</html>
